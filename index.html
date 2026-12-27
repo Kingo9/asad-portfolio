@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Asad Shaikh, entry-level software developer focused on backend engineering. Explore Java, Python and TypeScript projects and a public career profile."
+    />
+    <title>Asad Shaikh — Backend & Software Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#projects">Skip to projects</a>
+    <header>
+      <div class="wrap row">
+        <a class="logo" href="#home" aria-label="AS. Asad Shaikh home"
+          >AS<span>.</span></a
+        >
+        <button
+          id="menu"
+          aria-label="Toggle navigation"
+          aria-controls="nav"
+          aria-expanded="false"
+        >
+          <img src="menu.svg" alt="" />
+        </button>
+        <nav id="nav">
+          <a href="#home" aria-current="location">Home</a
+          ><a href="#projects">Projects</a><a href="#about">About</a
+          ><a href="#skills">Skills</a>
+        </nav>
+        <a class="btn" href="#contact"
+          >Let’s talk <img src="arrow-up-right.svg" alt=""
+        /></a>
+      </div>
+      <i id="progress"></i>
+    </header>
+    <main class="wrap">
+      <section id="home">
+        <div>
+          <div class="status">Open to entry-level roles</div>
+          <h1>Asad Shaikh<span>.</span></h1>
+          <div class="role">Backend & Software Developer</div>
+          <p>
+            I build REST APIs and data-driven applications with Java, Python and
+            TypeScript. I’m a 2026 Information Technology graduate from Mumbai.
+          </p>
+          <div class="row actions">
+            <a class="btn primary" href="#projects"
+              >View projects <img src="arrow-down.svg" alt="" /></a
+            ><a class="btn" href="profile.html"
+              ><img src="file-text.svg" alt="" /> Career profile</a
+            >
+          </div>
+          <div class="row socials">
+            <a href="https://github.com/Kingo9"
+              ><img src="github.svg" alt="" />GitHub</a
+            ><a href="https://www.linkedin.com/in/asad-shaikh-a56140249/"
+              ><img src="linkedin.svg" alt="" />LinkedIn</a
+            >
+          </div>
+        </div>
+        <div class="art">
+          <img
+            src="asad-portrait.jpg"
+            width="900"
+            height="1200"
+            alt="Asad Shaikh"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+      <section id="projects">
+        <div class="row heading">
+          <h2>Selected projects<span>.</span></h2>
+          <div
+            class="row filters"
+            role="group"
+            aria-label="Filter projects"
+          ></div>
+        </div>
+        <div class="sr" role="status" id="results"></div>
+        <div id="gallery"></div>
+      </section>
+      <section id="about">
+        <div>
+          <h2>About me<span>.</span></h2>
+          <p>
+            I’m Asad Ibrahim Shaikh. I’m looking for my first software
+            development role, with a focus on backend systems, databases and API
+            design.
+          </p>
+          <h3>Education</h3>
+          <p>
+            B.E. in Information Technology, 2026<br />Anjuman-I-Islam's M.H.
+            Saboo Siddik College of Engineering, Mumbai
+          </p>
+          <h3>Technical operations</h3>
+          <p>Asquare Manpower Solutions<br />October 2025 – March 2026</p>
+          <p>
+            I supported technical operations for digital examinations. My
+            software development experience comes from projects.
+          </p>
+        </div>
+        <div id="skills">
+          <h2>Skills<span>.</span></h2>
+          <details open>
+            <summary>Backend & APIs</summary>
+            <p>
+              Java, Spring Boot, Python, Django, FastAPI, Node.js, NestJS and
+              REST APIs
+            </p>
+          </details>
+          <details open>
+            <summary>Databases & tools</summary>
+            <p>SQL, NoSQL, Redis, Docker and Git</p>
+          </details>
+          <details open>
+            <summary>Frontend</summary>
+            <p>React and Next.js</p>
+          </details>
+        </div>
+      </section>
+      <section id="contact">
+        <div>
+          <h2>Let’s talk<span>.</span></h2>
+          <p>
+            Hiring for an entry-level backend or software developer role? I’d
+            love to hear about your team.
+          </p>
+          <div class="row">
+            <a href="mailto:shaikhasad9665@gmail.com"
+              >shaikhasad9665@gmail.com</a
+            ><button id="copy" aria-label="Copy email address">
+              <img src="copy.svg" alt="" />
+            </button>
+          </div>
+          <small role="status"></small>
+        </div>
+        <form novalidate>
+          <label
+            >Your name<input
+              name="sender"
+              autocomplete="name"
+              required
+              maxlength="80" /></label
+          ><label
+            >Email address<input
+              type="email"
+              autocomplete="email"
+              name="email"
+              required
+              maxlength="254" /></label
+          ><label
+            >Message<textarea
+              name="message"
+              required
+              maxlength="900"
+              rows="4"
+            ></textarea>
+          </label>
+          <div role="alert" id="error"></div>
+          <button class="btn primary">
+            Open email draft <img src="arrow-up-right.svg" alt="" /></button
+          ><small>Review and send in your email app.</small>
+        </form>
+      </section>
+    </main>
+    <footer class="wrap row">
+      © Asad Shaikh<a href="#home" class="row"
+        >Back to top <img src="arrow-up.svg" alt=""
+      /></a>
+    </footer>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="Close project" autofocus>
+        <img src="x.svg" alt="" />
+      </button>
+      <article></article>
+      <div class="row actions">
+        <a id="repo" class="btn primary"
+          >View repository <img src="arrow-up-right.svg" alt="" /></a
+        ><button class="btn" id="next">Next project →</button>
+      </div>
+    </dialog>
+  </body>
+</html>
