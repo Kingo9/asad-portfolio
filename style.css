@@ -826,3 +826,20 @@ textarea {
     color: black;
   }
 }
+
+.snip-card { min-width: 0; align-self: start; }
+.snip-card:has(.card[hidden]) { display: none; }
+.snip-card .card { width: 100%; }
+.snip-link {
+  display: flex;
+  justify-content: center;
+  padding: 13px 10px;
+  margin-block: 12px;
+  border-radius: 24px;
+  background: #ff936d;
+  color: #15171b;
+  font-size: 14px;
+  font-weight: 800;
+  text-align: center;
+}
+.snip-link:hover, .snip-link:focus-visible { background: #cdb8ff; }

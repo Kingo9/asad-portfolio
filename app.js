@@ -51,9 +51,10 @@ const projects = [
     "Backend Java",
     "Short links and click tracking",
     "Java · Spring Boot",
-    "A Spring service stores a mapping between an original URL and its short code. When a code is resolved, the service retrieves the destination and updates its click count in a database transaction.",
+    "A Spring service stores a mapping between an original URL and its short code. When a code is resolved, the service retrieves the destination and updates its click count in a database transaction. Demo links are temporary. Allow a minute for the server to wake up.",
     "link",
     "URL_SHORTNER",
+    "https://snip-asad.vercel.app/",
   ],
   [
     "Plate Detection",
@@ -107,6 +108,15 @@ const cover = (i) =>
   '<img src="' +
   projects[i][5] +
   '.svg" alt=""></div>';
+function demoLink(i) {
+  const link = document.createElement("a");
+  link.href = projects[i][7];
+  link.className = "snip-link";
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = "Make a Long Story Short ↗";
+  return link;
+}
 const sheet = $("dialog");
 let current;
 function show(i) {
@@ -121,6 +131,7 @@ function show(i) {
     "</small><p>" +
     story +
     "</p>";
+  if (projects[i][7]) $("article").append(demoLink(i));
   $("#repo").href = "https://github.com/Kingo9/" + projects[i][6];
   if (!sheet.open) sheet.showModal();
   else {
@@ -175,7 +186,14 @@ projects.forEach(([name, type, desc], i) => {
     box.style.setProperty("--x", e.clientX - r.left + "px");
     box.style.setProperty("--y", e.clientY - r.top + "px");
   };
-  $("#gallery").append(card);
+  if (projects[i][7]) {
+    const group = document.createElement("div");
+    group.className = "snip-card";
+    group.append(card, demoLink(i));
+    $("#gallery").append(group);
+  } else {
+    $("#gallery").append(card);
+  }
   observer.observe(card);
 });
 $("#next").onclick = () => {
